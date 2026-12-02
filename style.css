@@ -1,0 +1,393 @@
+/*
+    Sri Manjunatha Xerox and Stationery - style.css
+    COLOUR PALETTE
+    Main colour  : deep blue   #1e3a8a
+    Accent colour: amber       #f59e0b
+    Background   : light grey  #f5f7fb
+    Text         : dark grey   #1f2937
+    Cards        : white       #ffffff
+    Dark mode    : background #111827, cards #1f2937, text #e5e7eb
+*/
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 16px;
+    line-height: 1.6;
+    background-color: #f5f7fb;
+    color: #1f2937;
+}
+
+h1, h2, h3 {
+    font-family: "Poppins", Arial, Helvetica, sans-serif;
+    line-height: 1.25;
+}
+
+h1 { font-size: 40px; margin: 0 0 12px; }
+h2 { font-size: 24px; margin: 0 0 16px; }
+h3 { font-size: 18px; margin: 0 0 8px; }
+
+p {
+    max-width: 34em;
+    margin: 0 0 12px;
+}
+
+a {
+    color: #1e3a8a;
+}
+
+section {
+    padding: 40px 0;
+}
+
+.container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* Navbar */
+.navbar {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    background-color: #1e3a8a;
+}
+
+.nav-inner {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 10px 20px;
+}
+
+.brand {
+    color: #ffffff;
+    font-family: "Poppins", Arial, Helvetica, sans-serif;
+    text-decoration: none;
+    margin-right: 12px;
+}
+
+.nav-buttons {
+    display: flex;
+    gap: 8px;
+    order: 2;
+}
+
+.nav-buttons .button {
+    margin: 0;
+    padding: 8px 12px;
+}
+
+.nav-links {
+    display: none;
+    width: 100%;
+    order: 3;
+}
+
+.nav-links.open {
+    display: block;
+}
+
+.nav-links a {
+    display: block;
+    padding: 12px 0;
+    color: #ffffff;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+    color: #f59e0b;
+}
+
+/* Hero and buttons */
+.hero {
+    background-color: #1e3a8a;
+    color: #ffffff;
+    text-align: center;
+}
+
+.hero p {
+    margin: 0 auto 20px;
+}
+
+.button {
+    display: inline-block;
+    margin: 6px;
+    padding: 14px 24px;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: bold;
+    text-decoration: none;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.button-main {
+    background-color: #f59e0b;
+    color: #111827;
+}
+
+.button-main:hover {
+    background-color: #fbbf24;
+}
+
+.button-light {
+    background-color: #ffffff;
+    color: #1e3a8a;
+}
+
+.button-light:hover {
+    background-color: #dbe4ff;
+}
+
+/* Cards */
+.card-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    padding: 20px;
+    background-color: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px #c8cdd6;
+    transition: box-shadow 0.3s;
+}
+
+.card:hover {
+    box-shadow: 0 6px 16px #9ca3af;
+}
+
+.card p {
+    margin: 0;
+}
+
+/* Testimonial rotator */
+.testimonial-box {
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+.testimonial {
+    display: none;
+    padding: 24px;
+    background-color: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px #c8cdd6;
+    text-align: center;
+}
+
+.testimonial p {
+    margin: 0 auto 8px;
+}
+
+.testimonial.show {
+    display: block;
+}
+
+/* Tables */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #ffffff;
+}
+
+th, td {
+    padding: 12px;
+    border: 1px solid #d1d5db;
+    text-align: left;
+}
+
+th {
+    background-color: #1e3a8a;
+    color: #ffffff;
+}
+
+tr:hover {
+    background-color: #eef2ff;
+}
+
+/* Gallery slider */
+.slider {
+    max-width: 700px;
+    margin: 0 auto 20px;
+}
+
+.slide {
+    display: none;
+    height: 260px;
+    padding: 20px;
+    align-items: center;
+    justify-content: center;
+    background-color: #c7d2fe;
+    color: #1e3a8a;
+    border-radius: 12px;
+    font-weight: bold;
+    text-align: center;
+}
+
+.slide.show {
+    display: flex;
+}
+
+.slide img {
+    max-width: 100%;
+    max-height: 100%;
+}
+
+.slider-buttons {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 12px;
+}
+
+/* Contact page */
+.contact-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 30px;
+}
+
+label {
+    display: block;
+    margin: 12px 0 4px;
+    font-weight: bold;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #9ca3af;
+    border-radius: 6px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 16px;
+}
+
+textarea {
+    height: 140px;
+}
+
+.form-message {
+    margin-top: 12px;
+    font-weight: bold;
+}
+
+.form-message.error { color: #b91c1c; }
+.form-message.success { color: #15803d; }
+
+/* Footer and WhatsApp button */
+footer {
+    padding: 30px 0 90px;
+    background-color: #111827;
+    color: #e5e7eb;
+}
+
+footer h2 { font-size: 18px; }
+footer a { color: #f59e0b; }
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+}
+
+.whatsapp-float {
+    position: fixed;
+    right: 16px;
+    bottom: 16px;
+    z-index: 20;
+    padding: 14px 18px;
+    background-color: #25d366;
+    color: #111827;
+    border-radius: 30px;
+    font-weight: bold;
+    text-decoration: none;
+    box-shadow: 0 2px 8px #6b7280;
+    transition: background-color 0.3s;
+}
+
+.whatsapp-float:hover {
+    background-color: #1ebe5b;
+}
+
+/* Dark mode (the body gets the class dark-mode from script.js) */
+body.dark-mode {
+    background-color: #111827;
+    color: #e5e7eb;
+}
+
+body.dark-mode .card,
+body.dark-mode .testimonial,
+body.dark-mode table {
+    background-color: #1f2937;
+    box-shadow: 0 2px 8px #000000;
+}
+
+body.dark-mode th,
+body.dark-mode td {
+    border-color: #374151;
+}
+
+body.dark-mode tr:hover {
+    background-color: #374151;
+}
+
+body.dark-mode input,
+body.dark-mode textarea {
+    background-color: #1f2937;
+    color: #e5e7eb;
+    border-color: #4b5563;
+}
+
+body.dark-mode .contact-info a {
+    color: #fbbf24;
+}
+
+body.dark-mode .form-message.error { color: #fca5a5; }
+body.dark-mode .form-message.success { color: #86efac; }
+
+/* Tablet and desktop (mobile-first) */
+@media (min-width: 768px) {
+    .nav-links {
+        display: flex;
+        width: auto;
+        gap: 16px;
+        order: 1;
+    }
+
+    .nav-links a {
+        padding: 0;
+    }
+
+    #menu-button {
+        display: none;
+    }
+
+    .contact-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .footer-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .hero {
+        padding: 70px 0;
+    }
+}

@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | Sri Manjunatha Xerox and Stationery</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="navbar">
+        <nav class="nav-inner">
+            <a class="brand" href="index.html">Sri Manjunatha Xerox and Stationery</a>
+            <div class="nav-links" id="nav-links">
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="services.html">Services</a>
+                <a href="gallery.html">Gallery</a>
+                <a class="active" href="contact.html">Contact</a>
+            </div>
+            <div class="nav-buttons">
+                <button type="button" class="button button-main" id="theme-button">Dark</button>
+                <button type="button" class="button button-light" id="menu-button">Menu</button>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="container">
+                <h1>Contact Us</h1>
+                <p>Call, message or visit. We are happy to help.</p>
+            </div>
+        </section>
+
+        <section>
+            <div class="container contact-grid">
+                <div class="contact-info">
+                    <h2>Shop Details</h2>
+                    <p>Phone: <a href="tel:+917708926620">77089 26620</a></p>
+                    <p>Email: <a href="mailto:pranavpscgm@gmail.com">pranavpscgm@gmail.com</a></p>
+                    <p>SG Palya, opposite Christ University (Back Gate), Bengaluru - 560029.</p>
+                    <p>Open 8 AM - 9 PM. Sometimes closed on holidays.</p>
+                    <a class="button button-main" href="tel:+917708926620">Call Us</a>
+                    <a class="button button-main" href="https://wa.me/917708926620">WhatsApp</a>
+                    <a class="button button-main" href="https://www.google.com/maps/dir//Sri+Manjunatha+Xerox+and+stationery,+11,+1st+Main+Rd,+Tavarekere,+Bhavani+Nagar,+S.G.+Palya,+Bengaluru,+Karnataka+560029/@12.9344758,77.6155539,15z/data=!4m8!4m7!1m0!1m5!1m1!1s0x3bae153a8f8a5463:0xa5a6cb2d66ba91b5!2m2!1d77.6064737!2d12.9308282">Get Directions</a>
+                </div>
+
+                <div>
+                    <h2>Send a Message</h2>
+                    <!-- mailto opens the visitor's email app. Replace with a Google Form link if you prefer -->
+                    <form id="contact-form" action="mailto:pranavpscgm@gmail.com">
+                        <label for="name">Name</label>
+                        <input type="text" id="name" name="name" required minlength="2" maxlength="40">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" required>
+                        <label for="phone">Phone (optional)</label>
+                        <input type="text" id="phone" name="phone" maxlength="10">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="body" required minlength="10" maxlength="500"></textarea>
+                        <button type="submit" class="button button-main">Send Message</button>
+                        <p id="form-message" class="form-message"></p>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container footer-grid">
+            <div>
+                <h2>Sri Manjunatha Xerox and Stationery</h2>
+                <p>SG Palya, opposite Christ University (Back Gate), Bengaluru - 560029</p>
+                <p>Open 8 AM - 9 PM (sometimes closed on holidays)</p>
+            </div>
+            <div>
+                <p>Phone: <a href="tel:+917708926620">77089 26620</a></p>
+                <p>Email: <a href="mailto:pranavpscgm@gmail.com">pranavpscgm@gmail.com</a></p>
+            </div>
+        </div>
+    </footer>
+    <a class="whatsapp-float" href="https://wa.me/917708926620">WhatsApp Us</a>
+    <script src="script.js"></script>
+</body>
+</html>
